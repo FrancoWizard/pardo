@@ -16,3 +16,5 @@ stable release coming soon
 
 ![gatto](https://github.com/user-attachments/assets/be875ebc-a59a-432f-a02c-f9d5d4ebac8e)
 <a href="http://www.freepik.com">Designed by rawpixel.com / Freepik</a>
+
+FR
